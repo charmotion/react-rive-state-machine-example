@@ -15,7 +15,7 @@ import { useRive, useViewModel, useViewModelInstance, useViewModelInstanceNumber
 export function Mascot({ mood }: { mood: number }) {
   const { rive, RiveComponent } = useRive({
     src: "/characters/kiko.riv",
-    stateMachines: "CharacterViewModelMachine",
+    stateMachine: "CharacterViewModelMachine",
     autoplay: true,
   });
   const viewModel = useViewModel(rive, { name: "Character" });

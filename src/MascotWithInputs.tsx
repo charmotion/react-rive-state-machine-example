@@ -12,7 +12,7 @@ const MACHINE = "CharacterStateMachine";
 export function MascotWithInputs({ character = "kiko", mood, size = 320 }: { character?: Character; mood: Mood; size?: number }) {
   const { rive, RiveComponent } = useRive({
     src: rivUrl(character),
-    stateMachines: MACHINE,
+    stateMachine: MACHINE,
     autoplay: true,
   });
 
